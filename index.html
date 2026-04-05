@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto AI Portfolio Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Crypto AI Portfolio Tracker</h1>
+            <p>Track your AI-related token investments with real-time data and performance analytics</p>
+        </header>
+        <main>
+            <div id="portfolio-summary">
+                <h2>Portfolio Summary</h2>
+                <p>Total Value: <span id="total-value">$0.00</span></p>
+                <p>24h Change: <span id="change-24h">0.00%</span></p>
+            </div>
+            <div id="holdings">
+                <h2>Your Holdings</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Token</th>
+                            <th>Amount</th>
+                            <th>Price</th>
+                            <th>Value</th>
+                            <th>24h Change</th>
+                        </tr>
+                    </thead>
+                    <tbody id="holdings-table-body">
+                    </tbody>
+                </table>
+            </div>
+            <div id="add-token-form">
+                <h2>Add Token</h2>
+                <form id="token-form">
+                    <input type="text" id="token-symbol" placeholder="Token Symbol (e.g. BTC)" required>
+                    <input type="number" id="token-amount" placeholder="Amount" required>
+                    <button type="submit">Add Token</button>
+                </form>
+            </div>
+        </main>
+        <footer>
+            <p>Data updates every 5 minutes</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
